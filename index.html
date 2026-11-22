@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Periodic Table Finder</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #edf2f7;
+            margin: 0;
+            padding: 40px 15px;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 550px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #d5dce5;
+        }
+
+        h1 {
+            color: #315b82;
+            text-align: center;
+            font-size: 25px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .instructions {
+            background-color: #e5f1fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 25px 0;
+            font-size: 14px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #315b82;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #244663;
+        }
+
+        h3 {
+            color: #315b82;
+            margin-top: 25px;
+        }
+
+        #result {
+            background-color: #f4f6f8;
+            padding: 15px;
+            border-left: 4px solid #315b82;
+            border-radius: 5px;
+            min-height: 30px;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Non-Metal Elements</h1>
+        <p class="subtitle">Periodic Table Information Finder</p>
+
+        <div class="instructions">
+            <strong>Instructions:</strong>
+            <p>Enter the symbol of a non-metal element
+            (Example: H, O, Cl, Ne, Xe).</p>
+        </div>
+
+        <label for="Element1">Element Symbol:</label>
+        <input type="text" id="Element1"
+               placeholder="Enter element symbol">
+
+        <button py-click="check_element">
+            Check Details
+        </button>
+
+        <h3>Element Information</h3>
+
+        <div id="result">
+            Enter an element symbol to see its details.
+        </div>
+
+    </div>
+
+    <script type="py" src="./main.py"></script>
+
+</body>
+</html>

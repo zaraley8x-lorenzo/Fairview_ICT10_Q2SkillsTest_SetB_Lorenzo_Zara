@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Periodic Table Finder</title>
+    <title>Weather Instruments Information Board</title>
 
     <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css">
     <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
@@ -99,32 +99,32 @@
 
     <div class="container">
 
-        <h1>Non-Metal Elements</h1>
-        <p class="subtitle">Periodic Table Information Finder</p>
+        <h1>Weather Instruments Information Board</h1>
+        <p class="subtitle">Types of Weather Instruments and Their Uses</p>
 
         <div class="instructions">
             <strong>Instructions:</strong>
-            <p>Enter the symbol of a non-metal element
-            (Example: H, O, Cl, Ne, Xe).</p>
+            <p>Enter the name of a weather instrument
+            (Example: Thermometer, Barometer, Anemometer).</p>
         </div>
 
-        <label for="Element1">Element Symbol:</label>
-        <input type="text" id="Element1"
-               placeholder="Enter element symbol">
+        <label for="Instrument1">Weather Instrument:</label>
+        <input type="text" id="Instrument1"
+               placeholder="Enter weather instrument name">
 
-        <button py-click="check_element">
+        <button py-click="check_instrument">
             Check Details
         </button>
 
-        <h3>Element Information</h3>
+        <h3>Weather Instrument Information</h3>
 
         <div id="result">
-            Enter an element symbol to see its details.
+            Enter a weather instrument name to see its details.
         </div>
 
     </div>
 
-    <script type="py" src="./main.py"></script>
+    <script type="py" src="main.py"></script>
 
 </body>
 </html>

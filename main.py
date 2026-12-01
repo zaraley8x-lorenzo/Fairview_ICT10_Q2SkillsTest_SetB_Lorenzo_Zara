@@ -1,52 +1,41 @@
 
 from pyscript import document
 
-# Dictionary containing non-metal elements
-non_metals = {
-    "H": ("Hydrogen", 1, 1.008),
-    "He": ("Helium", 2, 4.0026),
-    "C": ("Carbon", 6, 12.011),
-    "N": ("Nitrogen", 7, 14.007),
-    "O": ("Oxygen", 8, 15.999),
-    "F": ("Fluorine", 9, 18.998),
-    "Ne": ("Neon", 10, 20.180),
-    "P": ("Phosphorus", 15, 30.974),
-    "S": ("Sulfur", 16, 32.06),
-    "Cl": ("Chlorine", 17, 35.45),
-    "Ar": ("Argon", 18, 39.948),
-    "Se": ("Selenium", 34, 78.971),
-    "Br": ("Bromine", 35, 79.904),
-    "Kr": ("Krypton", 36, 83.798),
-    "I": ("Iodine", 53, 126.904),
-    "Xe": ("Xenon", 54, 131.293),
-    "Rn": ("Radon", 86, 222),
-    "Ts": ("Tennessine", 117, 294),
-    "Og": ("Oganesson", 118, 294)
+# Dictionary containing weather instruments
+weather_instruments = {
+    "Thermometer": ("Measures Air Temperature", "Uses Degrees Celsius (°C)", "Measures how hot or cold the air is."),
+    "Barometer": ("Measures Atmospheric Pressure", "Uses Hectopascals (hPa)", "Measures air pressure to help monitor weather changes."),
+    "Anemometer": ("Measures Wind Speed", "Uses Kilometers per hour (km/h)", "Measures how fast the wind is blowing."),
+    "Hygrometer": ("Measures RelativeHumidity", "Uses Percentage (%)", "Measures the amount of moisture in the air."),
+    "Rain Gauge": ("Measures Rainfall", "Uses Millimeters (mm)", "Measures the amount of rainfall in an area."),
+    "Wind Vane": ("Measures Wind Direction", "Uses Cardinal Directions", "Identifies the direction from which the wind is blowing."),
+    "Weather Balloon": ("Measures Atmospheric Conditions", "Uses Various Instruments", "Collects atmospheric data at different altitudes."),
+    "Pyranometer": ("Measures Solar Radiation", "Uses Watts per square meter (W/m²)", "Measures incoming solar radiation.")
 }
 
 
 # Function to search for an element
-def check_element(event):
+def check_instrument(event):
 
     # Get the symbol entered by the user
-    Element1 = document.getElementById("Element1").value
-    Element1 = Element1.strip().capitalize()
+    Instrument1 = document.getElementById("Instrument1").value
+    Instrument1 = Instrument1.strip().capitalize()
 
     # Retrieve element information from the dictionary
-    result = non_metals.get(
-        Element1, ("Element not found", "-", "-")
+    result = weather_instruments.get(
+        Instrument1, ("Instrument not found", "-", "-")
     )
 
     # Display the result
-    if result[0] == "Element not found":
+    if result[0] == "Instrument not found":
         document.getElementById("result").innerHTML = (
-            "Element not found in the non-metals list."
+            "Instrument not found in the weather instruments list."
         )
 
     else:
         document.getElementById("result").innerHTML = (
-            f"<strong>Symbol:</strong> {Element1}<br>"
-            f"<strong>Element:</strong> {result[0]}<br>"
-            f"<strong>Atomic Number:</strong> {result[1]}<br>"
-            f"<strong>Atomic Mass:</strong> {result[2]}"
+            f"<strong>Instrument:</strong> {Instrument1}<br>"
+            f"<strong>Description:</strong> {result[0]}<br>"
+            f"<strong>Unit:</strong> {result[1]}<br>"
+            f"<strong>Use:</strong> {result[2]}"
         )
